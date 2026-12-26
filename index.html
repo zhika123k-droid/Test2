@@ -106,21 +106,21 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
 
 
 <div class="wrapper" id="mainWrapper">
-  <div class="door-box" id="door" onclick="this.classList.add('open');setTimeout(()=&gt;{this.classList.add('hidden');document.body.classList.remove('locked');},1500);">
+  <div class="door-box" id="door" onclick="this.querySelector('.right').style.transform='rotateY(105deg)';this.querySelector('.left').style.transform='rotateY(-105deg)';setTimeout(()=&gt;{this.style.display='none';document.body.style.overflow='auto';document.body.style.height='auto';},1500);">
     <div class="half right"><img id="imgDoor1" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
     <div class="half left"><img id="imgDoor2" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
-    <div class="cover-text-box">
-      <div class="editable" style="font-size: 22px; font-weight: bold;">لانە</div>
-      <div class="editable" style="font-size: 13px; margin-top: 4px;">دە زانکۆی سلێمانی</div>
+    <div class="cover-text-box" style="pointer-events: none;">
+      <div class="editable" style="font-size: 22px; font-weight: bold; pointer-events: none;">ئاهەنگیچمچممچ لانە</div>
+      <div class="editable" style="font-size: 13px; margin-top: 4px; pointer-events: none;">دەرچوویچنچنمچ زانکۆی سلێمانی</div>
     </div>
   </div>
 
   <div class="page">
     <img id="imgPage1" src="https://files.catbox.moe/uvuipk.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p1-text-box">
-      <div class="editable p1-title">بەوپەڕیدکدههششجهڵ خۆشحاڵییەوە</div>
-      <div class="editable p1-sub">بانگهێشتتان دەکەین بۆ ئاهەنگی دەرچوونی</div>
-      <div class="editable p1-name">لانە</div>
+      <div class="editable p1-title" style="font-size: 24px;">بەوپەڕی خۆشحاڵییەوە</div>
+      <div class="editable p1-sub">باکشنشنخنخن دەکەین بۆ ئاهەنگی دەرچوونی</div>
+      <div class="editable p1-name">ئەحە</div>
     </div>
   </div>
 
@@ -133,16 +133,16 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
       <div class="cal-cell" data-day="26">٢٦</div><div class="cal-cell" data-day="27">٢٧</div><div class="cal-cell selected" data-day="28">٢٨<svg class="classic-heart" viewBox="0 0 100 100" fill="none" style="pointer-events: auto; touch-action: none;"><path d="M50 85C50 85 15 62 15 36C15 23 25 15 36 15C43 15 48 19 50 24C52 19 57 15 64 15C75 15 85 23 85 36C85 62 50 85 50 85Z" stroke="#4a6482" stroke-width="2.5"></path></svg></div><div class="cal-cell" data-day="22">٢٢</div><div class="cal-cell" data-day="23">٢٣</div><div class="cal-cell" data-day="24">٢٤</div><div class="cal-cell" data-day="25">٢٥</div>
       <div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" data-day="29">٢٩</div><div class="cal-cell" data-day="30">٣٠</div><div class="cal-cell" data-day="31">٣١</div><div class="cal-cell" style="pointer-events:none"></div>
     </div>
-    <div class="p2-details" style="touch-action: none; transform: translate(-5.905602px, 6.879275px);">
+    <div class="p2-details" style="touch-action: none; transform: translate(-24.357542px, 226.2545px);">
       <div class="editable" id="timeTextLine" oninput="parseTimeFromText(this.innerText)">کاتژمێر: ٤:٠٠ی ئێوارە</div>
-      <div class="editable" style="font-size: 13px;">پارکی هەواری شار</div>
+      <div class="editable" style="font-size: 13px;">پارکیدکهچهچ هەواری شار</div>
     </div>
     <div class="editable p2-timer-label">ماوە بۆ ئاهەنگەکە</div>
-    <div class="timer-overlay" style="touch-action: none;">
+    <div class="timer-overlay" style="touch-action: none; transform: translate(-42.924031px, -125.730233px);">
       <div class="t-box"><span class="editable" id="d">367</span><small class="editable">ڕۆژ</small></div>
       <div class="t-box"><span class="editable" id="h">04</span><small class="editable">کاتژمێر</small></div>
-      <div class="t-box"><span class="editable" id="m">33</span><small class="editable">خولەک</small></div>
-      <div class="t-box"><span class="editable" id="s">41</span><small class="editable">چرکە</small></div>
+      <div class="t-box"><span class="editable" id="m">07</span><small class="editable">خولەک</small></div>
+      <div class="t-box"><span class="editable" id="s">15</span><small class="editable">چرکە</small></div>
     </div>
   </div>
 
@@ -150,7 +150,7 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
     <img id="imgPage3" src="https://files.catbox.moe/nxj2gd.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <img id="customMapImg" style="position:absolute; top:34.2%; left:20.2%; width:59.6%; height:36.8%; object-fit:cover; border-radius:12px; pointer-events:none; display:none;" onload="this.style.display='block'">
     <div class="p3-header">
-      <div class="editable p3-title">ناونیشانی ئاهەنگ</div>
+      <div class="editable p3-title">ناونیشانیچمنچ ئاهەنگ</div>
       <div class="editable p3-sub">پارکی هەواری شار - مەسرەحی ڕۆم</div>
     </div>
     <div class="editable p3-map-badge">Open in Maps</div>
@@ -163,8 +163,8 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
   <div class="page">
     <img id="imgPage4" src="https://files.catbox.moe/ebrac5.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="editable p4-poem">
-      چەندین وەرزمان بەڕێ کرد بە شەونخونی و بێداری<br>
-      ئەمڕۆ گوڵی سەرکەوتنمان چنی بەوپەڕی دیاری<br><br>
+      چەندین وەرزمان بەڕێ کرد بە شەونخونیمچمچنچ و بێداری<br>
+      ئەمڕۆ گوڵی سەرکەوتنمان چنی بەوپەڕی دیاریکشککشمش<br><br>
       شکۆی زانست لە بەرتایە و ئاسۆی ژیانت ڕووناکە<br>
       پیرۆزە لێت ئەی «لانە»، دڵمان بە تۆ ڕووناکە
     </div>
@@ -173,7 +173,7 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
   <div class="page">
     <img id="imgPage5" src="https://files.catbox.moe/d4kiru.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p5-top">
-      <div class="editable p5-title">ئامادەبوونتان<br>پشتڕاست بکەنەوە</div>
+      <div class="editable p5-title">ئامادەبوونتان<br>پشتڕاستچنچنچم بکەنەوە</div>
       <div class="editable p5-sub">تکایە پێمان بڵێن<br>کە بەشدار دەبن</div>
     </div>
     <input type="text" id="guestMsg" class="msg-input" placeholder="ناو یان نامەکەت بنووسە...">
@@ -516,7 +516,11 @@ function copyClientCode() {
   cl.querySelector('#copyBar')?.remove();
   cl.querySelectorAll('.pg-ctrl').forEach(e => e.remove());
   cb.classList.add('client-mode', 'locked');
-  cl.querySelector('#door')?.setAttribute('onclick', "this.classList.add('open');setTimeout(()=>{this.classList.add('hidden');document.body.classList.remove('locked');},1500);");
+  cl.querySelectorAll('.cover-text-box, .cover-text-box *').forEach(el => { el.style.pointerEvents = 'none'; el.removeAttribute('contenteditable'); });
+const cDoor = cl.querySelector('#door');
+if (cDoor) cDoor.setAttribute('onclick', "this.querySelector('.right').style.transform='rotateY(105deg)';this.querySelector('.left').style.transform='rotateY(-105deg)';setTimeout(()=>{this.style.display='none';document.body.style.overflow='auto';document.body.style.height='auto';},1500);");
+
+
 
   cb.dataset.wp = document.getElementById('contactInput').value.trim();
   cl.querySelectorAll('.editable').forEach(e => e.removeAttribute('contenteditable'));
@@ -543,9 +547,12 @@ document.querySelectorAll('.t-box span, .t-box small, .p2-details div, .p2-timer
 });
 const tb = document.getElementById('fontToolbar');
 if (tb) {
+  const grip = document.createElement('span');
+  grip.textContent = '⠿';
+  grip.style.cssText = 'color:#f8d88e;font-size:18px;padding:0 6px;cursor:grab;user-select:none;touch-action:none;';
+  tb.prepend(grip);
   let sx = 0, sy = 0, sl = 0, st = 0, drag = false;
-  tb.addEventListener('touchstart', e => {
-    if (e.target.tagName === 'BUTTON' || e.target.tagName === 'INPUT') return;
+  grip.addEventListener('touchstart', e => {
     drag = true;
     const r = tb.getBoundingClientRect();
     tb.style.transform = 'none';
@@ -554,14 +561,15 @@ if (tb) {
     sx = e.touches[0].clientX; sy = e.touches[0].clientY;
     sl = r.left; st = r.top;
   }, { passive: true });
-  tb.addEventListener('touchmove', e => {
+  window.addEventListener('touchmove', e => {
     if (!drag) return;
     e.preventDefault();
     tb.style.left = (sl + e.touches[0].clientX - sx) + 'px';
     tb.style.top = (st + e.touches[0].clientY - sy) + 'px';
   }, { passive: false });
-  tb.addEventListener('touchend', () => drag = false);
+  window.addEventListener('touchend', () => drag = false);
 }
+
 
 </script>
 
