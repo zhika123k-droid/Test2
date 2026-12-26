@@ -110,7 +110,7 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
     <div class="half right"><img id="imgDoor1" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
     <div class="half left"><img id="imgDoor2" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
     <div class="cover-text-box">
-      <div class="editable" style="font-size: 22px; font-weight: bold;">ئاهەنگی کەژان</div>
+      <div class="editable" style="font-size: 22px; font-weight: bold;">ئاهەنگی ڕامیاڕ</div>
       <div class="editable" style="font-size: 13px; margin-top: 4px;">دەرچووی زانکۆی سلێمانی</div>
     </div>
   </div>
@@ -118,9 +118,9 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
   <div class="page">
     <img id="imgPage1" src="https://files.catbox.moe/uvuipk.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p1-text-box">
-      <div class="editable p1-title">بەوپەڕیکچهشم خۆشحاڵییەوە</div>
-      <div class="editable p1-sub">بانگهێشتتانهچجچج دەکەین بۆ ئاهەنگی دەرچوونی</div>
-      <div class="editable p1-name">چمنچلانە</div>
+      <div class="editable p1-title">بەوپەڕی خۆشحاڵییەوە</div>
+      <div class="editable p1-sub">بانگهێشتتان دەکەین بۆ ئاهەنگی دەرچوونی</div>
+      <div class="editable p1-name" data-mx="0" data-my="0" style="transform: translate(0px, 0px);">لانە</div>
     </div>
   </div>
 
@@ -135,14 +135,14 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
     </div>
     <div class="p2-details" style="touch-action: none;">
       <div class="editable" id="timeTextLine" oninput="parseTimeFromText(this.innerText)">کاتژمێر: ٤:٠٠ی ئێوارە</div>
-      <div class="editable" style="font-size: 13px;">پارکی هەواری شار</div>
+      <div class="editable" style="font-size: 13px; transform: translate(3px, 0px);" data-mx="3" data-my="0">پارکی هەواری شار</div>
     </div>
     <div class="editable p2-timer-label">ماوە بۆ ئاهەنگەکە</div>
     <div class="timer-overlay" style="touch-action: none;">
-      <div class="t-box"><span class="editable" id="d">02</span><small class="editable">ڕۆژ</small></div>
+      <div class="t-box"><span class="editable" id="d">367</span><small class="editable">ڕۆژ</small></div>
       <div class="t-box"><span class="editable" id="h">04</span><small class="editable">کاتژمێر</small></div>
-      <div class="t-box"><span class="editable" id="m">44</span><small class="editable">خولەک</small></div>
-      <div class="t-box"><span class="editable" id="s">45</span><small class="editable">چرکە</small></div>
+      <div class="t-box"><span class="editable" id="m">35</span><small class="editable">خولەک</small></div>
+      <div class="t-box"><span class="editable" id="s">53</span><small class="editable">چرکە</small></div>
     </div>
   </div>
 
@@ -163,7 +163,7 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
   <div class="page">
     <img id="imgPage4" src="https://files.catbox.moe/ebrac5.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="editable p4-poem">
-      چەندین وەرزمان بەڕێ کرد بە شەونخونی و بێداری<br>
+      چەندینکدهچهچهچ وەرزمان بەڕێ کرد بە شەونخونی و بێداری<br>
       ئەمڕۆ گوڵی سەرکەوتنمان چنی بەوپەڕی دیاری<br><br>
       شکۆی زانست لە بەرتایە و ئاسۆی ژیانت ڕووناکە<br>
       پیرۆزە لێت ئەی «لانە»، دڵمان بە تۆ ڕووناکە
@@ -173,7 +173,7 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
   <div class="page">
     <img id="imgPage5" src="https://files.catbox.moe/d4kiru.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p5-top">
-      <div class="editable p5-title">ئامادەبوونتان<br>پشتڕاست بکەنەوە</div>
+      <div class="editable p5-title">ئامادەبوونتانهچمچمچ<br>پشتڕاست بکەنەوە</div>
       <div class="editable p5-sub">تکایە پێمان بڵێن<br>کە بەشدار دەبن</div>
     </div>
     <input type="text" id="guestMsg" class="msg-input" placeholder="ناو یان نامەکەت بنووسە...">
@@ -374,7 +374,7 @@ document.querySelectorAll('.cal-cell[data-day]').forEach(cell => {
   };
 });
 
-let targetTimestamp = new Date("2026-12-28T13:00:00").getTime();
+let targetTimestamp = new Date("2027-12-28T13:00:00").getTime();
 function syncDateFromInput() {
   const val = document.getElementById('eventDateInput').value;
   if (!val) return;
@@ -519,7 +519,7 @@ function copyClientCode() {
   cb.dataset.wp = document.getElementById('contactInput').value.trim();
   cl.querySelectorAll('.editable').forEach(e => e.removeAttribute('contenteditable'));
   const sc = cl.querySelector('#mainScript');
-  if (sc) sc.innerHTML = sc.innerHTML.split('2026-12-28T13:00:00').join(new Date(targetTimestamp).toISOString().slice(0, 19));
+  if (sc) sc.innerHTML = sc.innerHTML.split('2027-12-28T13:00:00').join(new Date(targetTimestamp).toISOString().slice(0, 19));
   const mu = document.getElementById('musicUrlInput').value.trim();
   if (mu) { cl.querySelector('#bgAudio').src = mu; cl.querySelector('#musicBtn').style.display = 'flex'; }
   navigator.clipboard.writeText('<!DOCTYPE html>\n' + cl.outerHTML).then(() => alert('✅ کۆدی کڕیار کۆپی کرا!'));
