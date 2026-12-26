@@ -107,83 +107,83 @@ body.client-mode.locked { overflow: hidden; height: 100vh; }
 
 <div class="wrapper" id="mainWrapper">
   <div class="door-box" id="door" onclick="this.querySelector('.right').style.transform='rotateY(105deg)';this.querySelector('.left').style.transform='rotateY(-105deg)';setTimeout(()=&gt;{this.style.display='none';document.body.style.overflow='auto';document.body.style.height='auto';},1500);">
-    <div class="half right"><img id="imgDoor1" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
-    <div class="half left"><img id="imgDoor2" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"></div>
+    <div class="half right" data-has5-bar="1"><img id="imgDoor1" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"><div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div></div>
+    <div class="half left" data-has5-bar="1"><img id="imgDoor2" src="https://files.catbox.moe/5uonr4.jpeg" referrerpolicy="no-referrer"><div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div></div>
     <div class="cover-text-box" style="pointer-events: none;">
-      <div class="editable" style="font-size: 22px; font-weight: bold; color: rgb(111, 118, 10) !important; pointer-events: none;">ئاهەنگیهشهشهش لانە</div>
-      <div class="editable" style="font-size: 13px; margin-top: 4px; pointer-events: none;">دەرچووی زانکۆی سلێمانی</div>
+      <div class="editable" style="font-size: 24px; font-weight: bold; pointer-events: none; cursor: text; font-family: Aref Ruqaa, serif; color: rgb(131, 17, 0) !important;" data-ed-done="1">ئاهەنگی لانە</div>
+      <div class="editable" style="font-size: 13px; margin-top: 4px; pointer-events: none; cursor: text;" data-ed-done="1">دەرچووی زانکۆی سلێمانی</div>
     </div>
   </div>
 
-  <div class="page">
+  <div class="page" data-has5-bar="1">
     <img id="imgPage1" src="https://files.catbox.moe/uvuipk.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p1-text-box">
-      <div class="editable p1-title" style="color: rgb(255, 134, 72) !important;">بەوپەڕی خۆشحاڵییەوە</div>
-      <div class="editable p1-sub" style="color: rgb(121, 26, 61) !important;">بانگهێشتتان دەکەین بۆ ئاهەنگی دەرچوونی</div>
-      <div class="editable p1-name">لانە</div>
+      <div class="editable p1-title" data-ed-done="1" style="pointer-events: auto; cursor: text; color: rgb(141, 134, 2) !important;">بەوپەڕیدکهخمن خۆشحاڵییەوە</div>
+      <div class="editable p1-sub" data-ed-done="1" style="pointer-events: auto; cursor: text;">بانگهێشتتان دەکەین بۆ ئاهەنگی دەرچوونی</div>
+      <div class="editable p1-name" data-ed-done="1" style="pointer-events: auto; cursor: text;">لانە</div>
     </div>
-  </div>
+  <div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div></div>
 
-  <div class="page">
+  <div class="page" data-has5-bar="1">
     <img id="imgPage2" src="https://files.catbox.moe/rhnsfs.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="cal-grid" id="calGrid">
-      <div class="cal-cell" data-day="5">٥</div><div class="cal-cell" data-day="6">٦</div><div class="cal-cell" data-day="7">٧</div><div class="cal-cell" data-day="1">١</div><div class="cal-cell" data-day="2">٢</div><div class="cal-cell" data-day="3">٣</div><div class="cal-cell" data-day="4">٤</div>
-      <div class="cal-cell" data-day="12">١٢</div><div class="cal-cell" data-day="13">١٣</div><div class="cal-cell" data-day="14">١٤</div><div class="cal-cell" data-day="8">٨</div><div class="cal-cell" data-day="9">٩</div><div class="cal-cell" data-day="10">١٠</div><div class="cal-cell" data-day="11">١١</div>
-      <div class="cal-cell" data-day="19">١٩</div><div class="cal-cell" data-day="20">٢٠</div><div class="cal-cell" data-day="21">٢١</div><div class="cal-cell" data-day="15">١٥</div><div class="cal-cell" data-day="16">١٦</div><div class="cal-cell" data-day="17">١٧</div><div class="cal-cell" data-day="18">١٨</div>
-      <div class="cal-cell" data-day="26">٢٦</div><div class="cal-cell" data-day="27">٢٧</div><div class="cal-cell selected" data-day="28">٢٨<svg class="classic-heart" viewBox="0 0 100 100" fill="none" style="pointer-events: auto; touch-action: none;"><path d="M50 85C50 85 15 62 15 36C15 23 25 15 36 15C43 15 48 19 50 24C52 19 57 15 64 15C75 15 85 23 85 36C85 62 50 85 50 85Z" stroke="#4a6482" stroke-width="2.5"></path></svg></div><div class="cal-cell" data-day="22">٢٢</div><div class="cal-cell" data-day="23">٢٣</div><div class="cal-cell" data-day="24">٢٤</div><div class="cal-cell" data-day="25">٢٥</div>
-      <div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" data-day="29">٢٩</div><div class="cal-cell" data-day="30">٣٠</div><div class="cal-cell" data-day="31">٣١</div><div class="cal-cell" style="pointer-events:none"></div>
+      <div class="cal-cell editable" data-day="5" data-ed-done="1" style="pointer-events: auto; cursor: text;">٥</div><div class="cal-cell editable" data-day="6" data-ed-done="1" style="pointer-events: auto; cursor: text;">٦</div><div class="cal-cell editable" data-day="7" data-ed-done="1" style="pointer-events: auto; cursor: text;">٧</div><div class="cal-cell editable" data-day="1" data-ed-done="1" style="pointer-events: auto; cursor: text;">١</div><div class="cal-cell editable" data-day="2" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢</div><div class="cal-cell editable" data-day="3" data-ed-done="1" style="pointer-events: auto; cursor: text;">٣</div><div class="cal-cell editable" data-day="4" data-ed-done="1" style="pointer-events: auto; cursor: text;">٤</div>
+      <div class="cal-cell editable" data-day="12" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٢</div><div class="cal-cell editable" data-day="13" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٣</div><div class="cal-cell editable" data-day="14" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٤</div><div class="cal-cell editable" data-day="8" data-ed-done="1" style="pointer-events: auto; cursor: text;">٨</div><div class="cal-cell editable" data-day="9" data-ed-done="1" style="pointer-events: auto; cursor: text;">٩</div><div class="cal-cell editable" data-day="10" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٠</div><div class="cal-cell editable" data-day="11" data-ed-done="1" style="pointer-events: auto; cursor: text;">١١</div>
+      <div class="cal-cell editable" data-day="19" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٩</div><div class="cal-cell editable" data-day="20" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٠</div><div class="cal-cell editable" data-day="21" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢١</div><div class="cal-cell editable" data-day="15" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٥</div><div class="cal-cell editable" data-day="16" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٦</div><div class="cal-cell editable" data-day="17" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٧</div><div class="cal-cell editable" data-day="18" data-ed-done="1" style="pointer-events: auto; cursor: text;">١٨</div>
+      <div class="cal-cell editable" data-day="26" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٦</div><div class="cal-cell editable" data-day="27" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٧</div><div class="cal-cell selected" data-day="28">٢٨<svg class="classic-heart" viewBox="0 0 100 100" fill="none" style="pointer-events: auto; touch-action: none;"><path d="M50 85C50 85 15 62 15 36C15 23 25 15 36 15C43 15 48 19 50 24C52 19 57 15 64 15C75 15 85 23 85 36C85 62 50 85 50 85Z" stroke="#4a6482" stroke-width="2.5"></path></svg></div><div class="cal-cell editable" data-day="22" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٢</div><div class="cal-cell editable" data-day="23" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٣</div><div class="cal-cell editable" data-day="24" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٤</div><div class="cal-cell editable" data-day="25" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٥</div>
+      <div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell" style="pointer-events:none"></div><div class="cal-cell editable" data-day="29" data-ed-done="1" style="pointer-events: auto; cursor: text;">٢٩</div><div class="cal-cell editable" data-day="30" data-ed-done="1" style="pointer-events: auto; cursor: text;">٣٠</div><div class="cal-cell editable" data-day="31" data-ed-done="1" style="pointer-events: auto; cursor: text;">٣١</div><div class="cal-cell" style="pointer-events:none"></div>
     </div>
     <div class="p2-details" style="touch-action: none;">
-      <div class="editable" id="timeTextLine" oninput="parseTimeFromText(this.innerText)">کاتژمێر: ٤:٠٠ی ئێوارە</div>
-      <div class="editable" style="font-size: 13px;">پارکی هەواری شار</div>
+      <div class="editable" id="timeTextLine" oninput="parseTimeFromText(this.innerText)" data-ed-done="1" style="pointer-events: auto; cursor: text;">کاتژمێر: ٤:٠٠ی ئێوارە</div>
+      <div class="editable" style="font-size: 13px; pointer-events: auto; cursor: text; color: rgb(123, 41, 0) !important; font-family: Cairo, sans-serif;" data-ed-done="1">پارکی دکشککشهەواری شار</div>
     </div>
-    <div class="editable p2-timer-label">ماوە بۆ ئاهەنگەکە</div>
+    <div class="editable p2-timer-label" data-ed-done="1" style="pointer-events: auto; cursor: text;">ماوە بۆ ئاهەنگەکە</div>
     <div class="timer-overlay" style="touch-action: none;">
-      <div class="t-box"><span class="editable" id="d">367</span><small class="editable">ڕۆژ</small></div>
-      <div class="t-box"><span class="editable" id="h">02</span><small class="editable">کاتژمێر</small></div>
-      <div class="t-box"><span class="editable" id="m">27</span><small class="editable">خولەک</small></div>
-      <div class="t-box"><span class="editable" id="s">32</span><small class="editable">چرکە</small></div>
+      <div class="t-box"><span class="editable" id="d" data-ed-done="1" style="pointer-events: auto; cursor: text; color: rgb(196, 188, 0) !important;">367</span><small class="editable" data-ed-done="1" style="pointer-events: auto; cursor: text;">ڕۆژ</small></div>
+      <div class="t-box"><span class="editable" id="h" data-ed-done="1" style="pointer-events: auto; cursor: text;">01</span><small class="editable" data-ed-done="1" style="pointer-events: auto; cursor: text; color: rgb(1, 110, 143) !important;">کاتژمێر</small></div>
+      <div class="t-box"><span class="editable" id="m" data-ed-done="1" style="pointer-events: auto; cursor: text; color: rgb(255, 197, 171) !important;">21</span><small class="editable" data-ed-done="1" style="pointer-events: auto; cursor: text;">خولەک</small></div>
+      <div class="t-box"><span class="editable" id="s" data-ed-done="1" style="pointer-events: auto; cursor: text;">57</span><small class="editable" data-ed-done="1" style="pointer-events: auto; cursor: text;">چرکە</small></div>
     </div>
-  </div>
+  <div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div><div class="editable" style="position: absolute; top: 40%; left: 15%; width: 70%; text-align: center; font-size: 24px; font-weight: bold; color: rgb(30, 41, 59); z-index: 99998; cursor: text; pointer-events: auto; transform: translate(0px, -18px);" data-ed-done="1" data-mx="0" data-my="-18">حاکی باشییێ</div><div class="editable" style="position: absolute; top: 40%; left: 15%; width: 70%; text-align: center; font-size: 24px; font-weight: bold; color: rgb(30, 41, 59); z-index: 99998; cursor: text; pointer-events: auto;" data-ed-done="1">نووسین لێرە بنووسە</div></div>
 
-  <div class="page">
+  <div class="page" data-has5-bar="1">
     <img id="imgPage3" src="https://files.catbox.moe/nxj2gd.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <img id="customMapImg" style="position:absolute; top:34.2%; left:20.2%; width:59.6%; height:36.8%; object-fit:cover; border-radius:12px; pointer-events:none; display:none;" onload="this.style.display='block'">
     <div class="p3-header">
-      <div class="editable p3-title" style="color: rgb(173, 62, 0) !important;">ناونیشانیشهشه ئاهەنگ</div>
-      <div class="editable p3-sub">پارکی هەواری شار - مەسرەحی ڕۆم</div>
+      <div class="editable p3-title" data-ed-done="1" style="pointer-events: auto; cursor: text; font-family: Readex Pro, sans-serif;">ناونیشانیچگگچکخ ئاهەنگ</div>
+      <div class="editable p3-sub" data-ed-done="1" style="pointer-events: auto; cursor: text;">پارکی هەواری شار - مەسرەحی ڕۆم</div>
     </div>
-    <div class="editable p3-map-badge">Open in Maps</div>
-    <div class="editable p3-pin-label">مەسرەحی ڕۆم</div>
-    <div class="editable p3-btn-label">کردنەوە لە نەخشە</div>
+    <div class="editable p3-map-badge" data-ed-done="1" style="pointer-events: auto; cursor: text;">Open in Maps</div>
+    <div class="editable p3-pin-label" data-ed-done="1" style="pointer-events: auto; cursor: text;">مەسرەحی ڕۆم</div>
+    <div class="editable p3-btn-label" data-ed-done="1" style="pointer-events: auto; cursor: text;">کردنەوە لە نەخشە</div>
     <a id="mLink1" href="https://www.google.com/maps/search/?api=1&amp;query=Hawari+Shar+Park+Sulaymaniyah" target="_blank" class="map-area"></a>
     <a id="mLink2" href="https://www.google.com/maps/search/?api=1&amp;query=Hawari+Shar+Park+Sulaymaniyah" target="_blank" class="map-btn"></a>
-  </div>
+  <div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div></div>
 
-  <div class="page">
+  <div class="page" data-has5-bar="1">
     <img id="imgPage4" src="https://files.catbox.moe/ebrac5.jpeg" class="bg-img" referrerpolicy="no-referrer">
-    <div class="editable p4-poem" style="color: rgb(185, 45, 93) !important;">
-      چەندین وەرزمان بەڕێ کرد بە شەونخونیچهچه و بێداری<br>
-      ئەمڕۆ گوڵی سەرکەوتنمان چنی بەوپەڕی دیاری<br>چههچ<br>
-      شکۆی زانست لە بەرتایە و ئاسۆی ژیانتهچهچ ڕووناکە<br>
+    <div class="editable p4-poem" style="color: rgb(181, 26, 0) !important;">
+      چەندین وەرزمان بەڕێ کرد بە دککشکششەونخونی و بێداری<br>
+      ئەمڕۆ گوڵی سەرکەوتنمان چنی بەوپەڕی دیاری<br><br>
+      شکۆی زانست لە بەرتایە و ئاسۆی ژیانت ڕووناکە<br>
       پیرۆزە لێت ئەی «لانە»، دڵمان بە تۆ ڕووناکە
     </div>
-  </div>
+  <div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div><div class="editable" style="position: absolute; top: 40%; left: 15%; width: 70%; text-align: center; font-size: 24px; font-weight: bold; color: rgb(38, 62, 15) !important; z-index: 99998; cursor: text; pointer-events: auto;" data-ed-done="1">چاکی باشەت نووسین لێرە بنووسە</div></div>
 
-  <div class="page">
+  <div class="page" data-has5-bar="1">
     <img id="imgPage5" src="https://files.catbox.moe/d4kiru.jpeg" class="bg-img" referrerpolicy="no-referrer">
     <div class="p5-top">
-      <div class="editable p5-title" style="color: rgb(181, 26, 0) !important;">ئامادەبوونتان<br>پشتڕاست بکەنەوە</div>
+      <div class="editable p5-title">ئامادەبوونتان<br>پشتڕاست بکەنەوە</div>
       <div class="editable p5-sub">تکایە پێمان بڵێن<br>کە بەشدار دەبن</div>
     </div>
     <input type="text" id="guestMsg" class="msg-input" placeholder="ناو یان نامەکەت بنووسە...">
     <button onclick="sendConfirm()" class="confirm-btn">✉️ پشتڕاستکردنەوە</button>
     <div class="p5-bottom">
-      <div class="editable" style="font-size: 13px; font-weight: bold;">بە خۆشەویستییەوە</div>
+      <div class="editable" style="font-size: 13px; font-weight: bold; pointer-events: auto; cursor: text;" data-ed-done="1">بە خۆشەویستییەوە</div>
       <div class="editable" style="font-size: 22px; font-weight: bold; line-height: 1.3; margin-top: 2px;">چاوەڕێی<br>بینینتانین</div>
-      <div class="editable" style="font-size: 11px; font-weight: bold; margin-top: 14px;">ئامادەبوونی ئێوە ڕازێنەرەوەی ئاهەنگەکەمانە</div>
+      <div class="editable" style="font-size: 11px; font-weight: bold; margin-top: 14px; pointer-events: auto; cursor: text;" data-ed-done="1">ئامادەبوونی ئێوە ڕازێنەرەوەی ئاهەنگەکەمانە</div>
     </div>
-  </div>
+  <div class="custom-5-bar" style="position: absolute; top: 12px; left: 12px; z-index: 99999; display: flex; gap: 6px; background: rgba(15, 23, 42, 0.85); padding: 5px 8px; border-radius: 20px;"><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(220, 38, 38); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">🗑️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(22, 163, 74); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">✏️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬇️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(37, 99, 235); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">⬆️</button><button type="button" style="width: 26px; height: 26px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 1.5px solid rgb(255, 255, 255); font-size: 13px; display: flex; align-items: center; justify-content: center; padding: 0px; cursor: pointer;">↩️</button></div></div>
 </div>
 
 <button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵</button>
@@ -644,7 +644,117 @@ setInterval(function() {
 })();
 </script>
 
+<script>
+setInterval(function() {
+  document.querySelectorAll('.wrapper *').forEach(function(el) {
+    if (el.children.length === 0 && el.textContent.trim().length > 0 && !el.dataset.edDone && el.tagName !== 'IMG' && el.tagName !== 'INPUT' && el.tagName !== 'BUTTON') {
+      el.dataset.edDone = '1';
+      el.classList.add('editable');
+      el.setAttribute('contenteditable', 'true');
+      el.style.pointerEvents = 'auto';
+      el.style.cursor = 'text';
+      if (typeof bindEditable === 'function') bindEditable(el);
+    }
+  });
+}, 1000);
+</script>
 
+<script>
+function inject5Bar(doc) {
+  if (!doc || !doc.body) return;
+  doc.querySelectorAll('.page, section, img').forEach(function(el) {
+    var box = (el.tagName === 'IMG') ? el.parentElement : el;
+    if (!box || box.offsetHeight < 250 || box.offsetWidth < 200) return;
+    if (box.closest('.editor-panel, .copy-bar, .custom-5-bar, .page-ctrl-bar')) return;
+    if (box.dataset.has5Bar === '1') return;
+    box.dataset.has5Bar = '1';
+
+    if (doc.defaultView.getComputedStyle(box).position === 'static') box.style.position = 'relative';
+
+    var bar = doc.createElement('div');
+    bar.className = 'custom-5-bar';
+    bar.style.cssText = 'position:absolute;top:12px;left:12px;z-index:99999;display:flex;gap:6px;background:rgba(15,23,42,0.85);padding:5px 8px;border-radius:20px;';
+
+    var mk = function(ico, bg, fn) {
+      var b = doc.createElement('button');
+      b.type = 'button';
+      b.textContent = ico;
+      b.style.cssText = 'width:26px;height:26px;border-radius:50%;background:' + bg + ';color:#fff;border:1.5px solid #fff;font-size:13px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;';
+      b.onclick = function(e) { e.stopPropagation(); fn(); };
+      return b;
+    };
+
+    bar.appendChild(mk('🗑️', '#dc2626', function() {
+      if (confirm('ئەم پەڕەیە بسڕێتەوە؟')) {
+        box.style.display = 'none';
+        window.deletedPages = window.deletedPages || [];
+        window.deletedPages.push(box);
+        var rb = document.getElementById('globalRestoreBtn');
+        if (rb) rb.style.display = 'block';
+      }
+    }));
+    bar.appendChild(mk('✏️', '#16a34a', function() {
+      var t = doc.createElement('div');
+      t.className = 'editable';
+      t.setAttribute('contenteditable', 'true');
+      t.innerText = 'نووسین لێرە بنووسە';
+      t.style.cssText = 'position:absolute;top:40%;left:15%;width:70%;text-align:center;font-size:24px;font-weight:bold;color:#1e293b;z-index:99998;cursor:text;';
+      box.appendChild(t);
+      if (typeof bindEditable === 'function') bindEditable(t);
+      t.focus();
+    }));
+    bar.appendChild(mk('⬇️', '#2563eb', function() {
+      if (box.nextElementSibling) box.parentNode.insertBefore(box.nextElementSibling, box);
+    }));
+    bar.appendChild(mk('⬆️', '#2563eb', function() {
+      if (box.previousElementSibling) box.parentNode.insertBefore(box, box.previousElementSibling);
+    }));
+    bar.appendChild(mk('↩️', '#ea580c', function() {
+      var added = box.querySelectorAll('.editable');
+      if (added.length > 0) added[added.length - 1].remove();
+    }));
+
+    box.appendChild(bar);
+  });
+}
+
+setInterval(function() {
+  inject5Bar(document);
+  document.querySelectorAll('iframe').forEach(function(fr) {
+    try { inject5Bar(fr.contentDocument); } catch (e) {}
+  });
+}, 1000);
+</script>
+
+
+<script>
+(function() {
+  window.deletedPages = [];
+  var restoreBtn = document.createElement('button');
+  restoreBtn.type = 'button';
+  restoreBtn.textContent = '↩️ گەڕاندنەوەی پەڕەی سڕاوە';
+  restoreBtn.style.cssText = 'display:none;position:fixed;bottom:68px;left:50%;transform:translateX(-50%);z-index:999999;background:#ea580c;color:#fff;border:2px solid #fff;padding:8px 16px;border-radius:20px;font-weight:bold;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,0.3);cursor:pointer;';
+  restoreBtn.onclick = function() {
+    var last = window.deletedPages.pop();
+    if (last) last.style.display = '';
+    if (window.deletedPages.length === 0) restoreBtn.style.display = 'none';
+  };
+  document.body.appendChild(restoreBtn);
+
+  document.addEventListener('click', function(e) {
+    var btn = e.target.closest('button');
+    if (btn && btn.textContent.indexOf('🗑️') !== -1) {
+      e.stopImmediatePropagation();
+      var pageBox = btn.closest('.custom-5-bar, .page-ctrl-bar')?.parentElement;
+      if (pageBox && confirm('ئەم پەڕەیە بسڕێتەوە؟')) {
+        pageBox.style.display = 'none';
+        window.deletedPages.push(pageBox);
+        restoreBtn.style.display = 'block';
+      }
+    }
+  }, true);
+})();
+</script><button type="button" style="display: none; position: fixed; bottom: 68px; left: 50%; transform: translateX(-50%); z-index: 999999; background: rgb(234, 88, 12); color: rgb(255, 255, 255); border: 2px solid rgb(255, 255, 255); padding: 8px 16px; border-radius: 20px; font-weight: bold; font-size: 13px; box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px; cursor: pointer;">↩️ گەڕاندنەوەی پەڕەی سڕاوە</button>
 
 
 
